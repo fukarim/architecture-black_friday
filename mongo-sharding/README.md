@@ -1,4 +1,4 @@
-# MongoDB Sharding Setup
+# MongoDB Sharding
 
 ## Запуск проекта
 
