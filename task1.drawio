@@ -208,8 +208,10 @@
         <mxCell id="rE3kTsffdQPBaSP7OS_2-128" edge="1" parent="1" source="rE3kTsffdQPBaSP7OS_2-121" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=1.006;entryY=0.333;entryDx=0;entryDy=0;entryPerimeter=0;" target="rE3kTsffdQPBaSP7OS_2-107">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="rE3kTsffdQPBaSP7OS_2-168" edge="1" parent="1" source="rE3kTsffdQPBaSP7OS_2-129" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="rE3kTsffdQPBaSP7OS_2-158">
-          <mxGeometry relative="1" as="geometry" />
+        <mxCell id="rE3kTsffdQPBaSP7OS_2-168" edge="1" parent="1" source="rE3kTsffdQPBaSP7OS_2-129" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=0;" target="rE3kTsffdQPBaSP7OS_2-159">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="40" y="2415" as="targetPoint" />
+          </mxGeometry>
         </mxCell>
         <mxCell id="rE3kTsffdQPBaSP7OS_2-129" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="pymongo-api" vertex="1">
           <mxGeometry height="60" width="120" x="-170" y="2385" as="geometry" />
@@ -325,27 +327,13 @@
         <mxCell id="rE3kTsffdQPBaSP7OS_2-157" edge="1" parent="1" source="rE3kTsffdQPBaSP7OS_2-151" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=1.006;entryY=0.333;entryDx=0;entryDy=0;entryPerimeter=0;" target="rE3kTsffdQPBaSP7OS_2-138">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="rE3kTsffdQPBaSP7OS_2-158" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;align=center;" value="Redis" vertex="1">
-          <mxGeometry height="190" width="280" x="40" y="2320" as="geometry" />
+        <mxCell id="rE3kTsffdQPBaSP7OS_2-159" parent="1" style="shape=cylinder3;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;size=15;" value="Redis" vertex="1">
+          <mxGeometry height="160" width="140" x="90" y="2335" as="geometry" />
         </mxCell>
-        <mxCell id="rE3kTsffdQPBaSP7OS_2-159" parent="1" style="shape=cylinder3;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;size=15;" value="Redis&lt;br&gt;master" vertex="1">
-          <mxGeometry height="80" width="60" x="60" y="2380" as="geometry" />
-        </mxCell>
-        <mxCell id="rE3kTsffdQPBaSP7OS_2-160" parent="1" style="shape=cylinder3;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;size=15;fillColor=light-dark(#FFFFFF,#999999);" value="Redis&lt;br&gt;slave" vertex="1">
-          <mxGeometry height="80" width="60" x="240" y="2378" as="geometry" />
-        </mxCell>
-        <mxCell id="rE3kTsffdQPBaSP7OS_2-162" edge="1" parent="1" source="rE3kTsffdQPBaSP7OS_2-159" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=0;" target="rE3kTsffdQPBaSP7OS_2-160">
+        <mxCell id="rE3kTsffdQPBaSP7OS_2-170" edge="1" parent="1" source="rE3kTsffdQPBaSP7OS_2-159" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.001;entryY=0.532;entryDx=0;entryDy=0;entryPerimeter=0;" target="rE3kTsffdQPBaSP7OS_2-134">
           <mxGeometry relative="1" as="geometry">
-            <Array as="points">
-              <mxPoint x="140" y="2410" />
-              <mxPoint x="140" y="2390" />
-              <mxPoint x="230" y="2390" />
-              <mxPoint x="230" y="2418" />
-            </Array>
+            <mxPoint x="320" y="2415" as="sourcePoint" />
           </mxGeometry>
-        </mxCell>
-        <mxCell id="rE3kTsffdQPBaSP7OS_2-170" edge="1" parent="1" source="rE3kTsffdQPBaSP7OS_2-158" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0.001;entryY=0.532;entryDx=0;entryDy=0;entryPerimeter=0;" target="rE3kTsffdQPBaSP7OS_2-134">
-          <mxGeometry relative="1" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
